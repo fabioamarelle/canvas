@@ -2,12 +2,6 @@
 
 A full-stack, real-time collaborative digital whiteboard platform. Canvas allows multiple users to draw, sketch, and share ideas simultaneously across web and mobile devices with near-zero latency. 
 
-## Why a Monorepo?
-
-While Canvas consists of distinct, fully decoupled clients and backend services, they are housed together in a single repository. **The primary goal is frictionless deployment and environment parity.** 
-
-By keeping the web application, mobile source code, Java WebSocket server, and database initialization scripts in one place alongside a unified `docker-compose.yml`, the entire ecosystem can be spun up simultaneously with a single command. This guarantees version synchronization across the entire stack, simplifies local development, and eliminates the overhead of managing cross-repository dependencies for a unified product release.
-
 ## Repository Structure
 
 * **`/canvas-java-server`**
